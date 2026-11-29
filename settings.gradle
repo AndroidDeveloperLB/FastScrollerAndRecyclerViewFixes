@@ -1,3 +1,0 @@
-rootProject.name = "FastScrollerAndRecyclerViewFixes"
-include ':app'
-include ':library'
